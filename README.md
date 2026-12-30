@@ -497,7 +497,7 @@ loan-default-analysis-python-statistics/
 │       ├── 07_mean_annuity_by_contract_type.png
 │       └── 08_target_association_by_category.png
 └── Presentation/
-    └── Loan_Default_Statistical_Analysis_Executive_Review_Professionally_Formatted.pptx
+    └── Loan_Default_Statistical_Analysis_Executive.pptx
 ```
 
 The visualization files are the eight project charts extracted from the executive presentation. The presentation in the repository is the professionally formatted 18-slide version.
