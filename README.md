@@ -406,22 +406,6 @@ The current notebook does **not** directly test whether income, credit amount or
 
 Gender and other demographic attributes should not be used as automatic approval or rejection criteria. The observed association is unadjusted and small, and the analysis does not establish a causal relationship. Any lending policy must follow applicable fair-lending and regulatory requirements.
 
-## Limitations and quality checks
-
-1. **Target definition is incomplete:** The dictionary does not specify the exact late-payment day threshold or number of instalments used to assign `TARGET = 1`.
-2. **Dataset provenance is not supplied:** The applicant-level CSV is now included in this repository. The supplied project files do not establish its original source, license or redistribution permission; verify those rights before keeping the repository public or redistributing the data.
-3. **Currency is not specified:** Monetary figures are shown in source units, not labeled as dollars or rupees.
-4. **Missing values remain:** No complete imputation or missingness-by-target analysis is implemented.
-5. **Special employment code:** The value 365243 in `DAYS_EMPLOYED` is not explained in the supplied dictionary.
-6. **Numerical summaries include encoded fields:** `SK_ID_CURR`, `TARGET` and numeric flags are included by `numerical_analysis`; their means and skewness are not generally useful as continuous-variable summaries.
-7. **No simple random sample comparison:** The notebook creates a gender-stratified sample but does not create the separate simple random sample mentioned in the task description.
-8. **Income versus target not tested:** The notebook reports group means and medians but does not conduct a direct two-group test or adjust for other variables.
-9. **Confidence-interval interpretation:** Comparing a subgroup mean with a confidence interval for an overall mean is not an independent group test. The notebook's statement about the car-ownership intervals is also incorrect; the numerical intervals do not overlap.
-10. **Outlier filtering is sequential:** The per-column removal counts depend on the order of filtering and updated quartiles. Later filters can change earlier distributions, so rechecking the final data can still flag IQR outliers.
-11. **Sampling simulations are stochastic:** The repeated-sampling functions do not set a seed and use sampling with replacement.
-12. **Test assumptions are only partly documented:** The notebook does not report normality or equal-variance checks for the t-tests/ANOVA, and it does not apply a multiple-testing correction.
-13. **No predictive model:** There is no logistic regression, machine-learning model, calibration analysis, out-of-time validation or individual risk score.
-14. **No SQL or Power BI layer:** The uploaded project materials contain a Python statistical notebook and executive presentation, not a SQL analysis or interactive Power BI dashboard.
 
 ## Tools and technologies
 
