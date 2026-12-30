@@ -409,7 +409,7 @@ Gender and other demographic attributes should not be used as automatic approval
 ## Limitations and quality checks
 
 1. **Target definition is incomplete:** The dictionary does not specify the exact late-payment day threshold or number of instalments used to assign `TARGET = 1`.
-2. **Dataset provenance is not supplied:** The uploaded files do not identify the original source, license or permission to redistribute the applicant-level CSV. Confirm these before publishing the raw data.
+2. **Dataset provenance is not supplied:** The applicant-level CSV is now included in this repository. The supplied project files do not establish its original source, license or redistribution permission; verify those rights before keeping the repository public or redistributing the data.
 3. **Currency is not specified:** Monetary figures are shown in source units, not labeled as dollars or rupees.
 4. **Missing values remain:** No complete imputation or missingness-by-target analysis is implemented.
 5. **Special employment code:** The value 365243 in `DAYS_EMPLOYED` is not explained in the supplied dictionary.
@@ -452,19 +452,9 @@ pip install -r requirements.txt
 
 ### 2. Add the source data
 
-Place the source CSV at:
+The source CSV is already included at `Dataset/application.csv`. The supplied data dictionary is available at `Dataset/columns_description.xlsx`.
 
-```text
-Dataset/application.csv
-```
-
-The supplied data dictionary is already included as:
-
-```text
-Dataset/columns_description.xlsx
-```
-
-The raw CSV is intentionally not included in this proposed public package until its source and redistribution permission are confirmed. Use the original dataset only when you are authorized to do so.
+Before redistributing the repository, confirm that the CSV's original source and license permit public sharing. If you do not have redistribution permission, remove the applicant-level CSV from the public repository and provide instructions for obtaining it from its authorised source.
 
 ### 3. Run the notebook
 
@@ -477,14 +467,14 @@ jupyter lab
 Open:
 
 ```text
-Notebooks/Statistics_Project_Loan_Default_Analysis.ipynb
+Notebooks/Statistics Project Loan Default Analysis.ipynb
 ```
 
-The proposed notebook copy uses a relative path to load `../Dataset/application.csv`. Run the cells in order.
+The notebook reads `application.csv`. Run Jupyter from the `Notebooks/` folder, or update the notebook's CSV path to `../Dataset/application.csv` when launching Jupyter from the repository root. Run the cells in order.
 
 ## Repository structure
 
-The proposed structure preserves the single end-to-end notebook rather than splitting the analysis into unnecessary notebooks. The reusable functions remain in the notebook because no separate Python module was supplied.
+This tree reflects the files and folder names currently present on the repository's `main` branch. It includes the application CSV now uploaded to `Dataset/` and does not include a separate `Documentation/` folder.
 
 ```text
 loan-default-analysis-python-statistics/
@@ -492,10 +482,10 @@ loan-default-analysis-python-statistics/
 ├── .gitignore
 ├── requirements.txt
 ├── Dataset/
-│   ├── columns_description.xlsx
-│   └── application.csv                 # add only after source/licence clearance
+│   ├── application.csv
+│   └── columns_description.xlsx
 ├── Notebooks/
-│   └── Statistics_Project_Loan_Default_Analysis.ipynb
+│   └── Statistics Project Loan Default Analysis.ipynb
 ├── Outputs/
 │   └── Visualizations/
 │       ├── 01_payment_difficulty_distribution.png
@@ -506,13 +496,12 @@ loan-default-analysis-python-statistics/
 │       ├── 06_income_confidence_intervals_by_car_ownership.png
 │       ├── 07_mean_annuity_by_contract_type.png
 │       └── 08_target_association_by_category.png
-├── Presentation/
-│   └── Loan_Default_Statistical_Analysis_Executive_Review.pptx
-└── Documentation/
-    └── Dataset_Publication_Note.md
+└── Presentation/
+    └── Loan_Default_Statistical_Analysis_Executive_Review_Professionally_Formatted.pptx
 ```
 
-The chart images in `Outputs/Visualizations/` are extracted from the supplied executive presentation and are the project's actual visuals, not generated examples.
+The visualization files are the eight project charts extracted from the executive presentation. The presentation in the repository is the professionally formatted 18-slide version.
+
 
 ## Author
 
