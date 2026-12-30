@@ -1,0 +1,14 @@
+# Dependencies imported by the loan default analysis notebook
+pandas
+numpy
+scipy
+matplotlib
+seaborn
+scikit-learn
+
+# Jupyter environment
+jupyterlab
+ipykernel
+
+# Excel support for the accompanying data dictionary
+openpyxl

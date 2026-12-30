@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+secrets/
+*.pem
+*.key
+
+# Local data: do not commit the applicant-level file until source/license
+# and redistribution permission have been confirmed.
+Dataset/application.csv
+
+# Temporary files, logs and caches
+*.log
+*.tmp
+*.bak
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Operating system / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
